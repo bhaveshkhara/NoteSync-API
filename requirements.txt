@@ -1,0 +1,6 @@
+Microsoft.EntityFrameworkCore.SqlServer
+Microsoft.EntityFrameworkCore.Tools
+Swashbuckle.AspNetCore
+
+"Server=(local)\\SQLEXPRESS;Database=NotesDb;Trusted_Connection=true;TrustServerCertificate=True;"
+
